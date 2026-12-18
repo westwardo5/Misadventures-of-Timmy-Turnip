@@ -22,7 +22,7 @@ Download and extract the ZIP file, then launch the executable.
 
 ### Gameplay Video
 
-[Watch Gameplay Demonstration](INSERT_VIDEO_URL)
+[Watch Gameplay Demonstration](https://youtu.be/hwIQQO9gDX4)
 
 ## Gameplay Features
 
