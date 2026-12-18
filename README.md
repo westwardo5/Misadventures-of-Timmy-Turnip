@@ -16,7 +16,7 @@ I served as the primary programmer, implementing and adapting gameplay systems w
 
 ### Playable Windows Build
 
-[Download the Latest Release](INSERT_RELEASE_URL)
+[Download the Latest Release](https://github.com/westwardo5/Misadventures-of-Timmy-Turnip/releases/tag/v1.0)
 
 Download and extract the ZIP file, then launch the executable.
 
